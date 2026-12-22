@@ -85,7 +85,7 @@ Although the application has undergone testing, bugs and compatibility issues ma
 
 ## Video Tutorial
 
-A complete video tutorial is planned.
+https://youtu.be/nZJgzLC4Cx4
 
 ## Feedback and Bug Reports
 
