@@ -7,7 +7,7 @@ Manage your headset, transfer files, install applications and create backups dir
 ## Video Introduction
 
 <a href="https://youtu.be/nZJgzLC4Cx4">
-  <img src="thumbnail-play.png" width="500" alt="Play OnaQuest introduction">
+  <img src="OnaQuest%20intro%20with%20centered%20play%20button.png" width="500" alt="Play OnaQuest introduction">
 </a>
 
 ## Downloads
