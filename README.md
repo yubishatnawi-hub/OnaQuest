@@ -4,6 +4,11 @@ A free, lightweight device manager for Meta Quest.
 
 Manage your headset, transfer files, install applications and create backups directly from your Windows PC. No ads, subscriptions or OnaQuest account required.
 
+## Video Tutorial
+
+https://youtu.be/nZJgzLC4Cx4
+
+
 ## Downloads
 
 [Download OnaQuest from GitHub Releases](https://github.com/yubishatnawi-hub/OnaQuest/releases)
@@ -83,9 +88,6 @@ OnaQuest is an independent project created with significant assistance from AI, 
 
 Although the application has undergone testing, bugs and compatibility issues may still exist. Some device configurations have only been tested through simulation.
 
-## Video Tutorial
-
-https://youtu.be/nZJgzLC4Cx4
 
 ## Feedback and Bug Reports
 
