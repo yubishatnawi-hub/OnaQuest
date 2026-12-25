@@ -6,8 +6,7 @@ Manage your headset, transfer files, install applications and create backups dir
 
 ## Video Tutorial
 
-https://youtu.be/nZJgzLC4Cx4
-
+[![Watch the OnaQuest tutorial](https://img.youtube.com/vi/nZJgzLC4Cx4/hqdefault.jpg)](https://youtu.be/nZJgzLC4Cx4)
 
 ## Downloads
 
