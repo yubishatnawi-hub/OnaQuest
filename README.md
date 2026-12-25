@@ -7,7 +7,7 @@ Manage your headset, transfer files, install applications and create backups dir
 ## Video Introduction
 
 <a href="https://youtu.be/nZJgzLC4Cx4">
-  <img src="thumbnail.png" width="500" alt="Introducing OnaQuest">
+  <img src="Introducing%20OnaQuest_%20VR%20File%20Manager.png" width="500" alt="Introducing OnaQuest">
 </a>
 
 ## Downloads
